@@ -49,6 +49,13 @@ Useful, copy-paste things for marketers who want to get found in search **and** 
 
 ---
 
+### 🧰 Free tools
+
+- **[Schema (JSON-LD) Generator](https://anirudh-katti.github.io/schema-generator/)** , pick a type, fill the form, copy valid schema.org markup. Runs entirely in your browser, no signup.
+- **[Meta Tags & Google Preview Generator](https://anirudh-katti.github.io/meta-preview/)** , write your title and description, watch the live Google and social previews, copy the full `<head>` block. Browser-only, no signup.
+
+---
+
 ### 🛠️ Tech & tools
 
 **SEO, analytics & search**
