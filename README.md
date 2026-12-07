@@ -44,6 +44,7 @@ Useful, copy-paste things for marketers who want to get found in search **and** 
 | ✍️ **[marketing-prompts](https://github.com/anirudh-katti/marketing-prompts)** | Battle-tested prompts for SEO briefs, content, schema and ad copy |
 | 🏷️ **[schema-templates](https://github.com/anirudh-katti/schema-templates)** | Copy-paste JSON-LD for LocalBusiness, FAQ, Service, Review and more |
 | ⚡ **[marketing-automations](https://github.com/anirudh-katti/marketing-automations)** | Sanitised n8n / Zapier / Make workflows (lead alerts, GSC reporting) |
+| 💡 **[seo-aeo-geo-tips](https://github.com/anirudh-katti/seo-aeo-geo-tips)** | Practical SEO / AEO / GEO tips, updated daily. Built in public with an [n8n automation](https://github.com/anirudh-katti/seo-aeo-geo-tips/blob/main/automation/README.md) |
 
 > New account, so these are rolling out, star the ones you want and they'll fill up fast.
 
