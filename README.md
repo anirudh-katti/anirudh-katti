@@ -54,6 +54,7 @@ Useful, copy-paste things for marketers who want to get found in search **and** 
 - **[Schema (JSON-LD) Generator](https://anirudh-katti.github.io/schema-generator/)** , pick a type, fill the form, copy valid schema.org markup. Runs entirely in your browser, no signup.
 - **[Meta Tags & Google Preview Generator](https://anirudh-katti.github.io/meta-preview/)** , write your title and description, watch the live Google and social previews, copy the full `<head>` block. Browser-only, no signup.
 - **[llms.txt Generator](https://anirudh-katti.github.io/llms-txt/)** , build a valid `llms.txt` so AI answer engines can understand and cite your site. Add your key pages, copy or download. No signup.
+- **[robots.txt Builder & Checker](https://anirudh-katti.github.io/robots-txt/)** , build a correct `robots.txt`, decide which AI crawlers (ChatGPT, Claude, Perplexity, Google AI) may read your site, add your sitemap, and lint one you already have. Browser-only, no signup.
 
 ---
 
